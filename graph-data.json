@@ -1,6 +1,6 @@
 {
   "title": "ND Tracker shared figures — 8 Pocket pallets per day",
-  "updated": "2026-11-19 7:10 PM EST",
+  "updated": "2026-12-03 11:35 PM EST",
   "timezone": "America/New_York",
   "machine": "8 Pocket",
   "crew_leaders": {
@@ -17,26 +17,26 @@
   },
   "history_starts": "2026-10-03",
   "this_block": {
-    "start": "2026-11-16",
-    "end": "2026-11-19",
+    "start": "2026-12-02",
+    "end": "2026-12-05",
     "day_crew": "C",
     "night_crew": "A",
     "pairing": "C/A",
     "in_progress": true,
-    "day": [69, 42, 44, 72],
-    "night": [50, 41, 61, null]
+    "day": [56, null, null, null],
+    "night": [39, null, null, null]
   },
   "last_block": {
-    "start": "2026-11-12",
-    "end": "2026-11-15",
+    "start": "2026-11-28",
+    "end": "2026-12-01",
     "day_crew": "B",
     "night_crew": "D",
     "pairing": "B/D",
-    "day": [62, 59, 69, 52],
-    "night": [61, 57, 61, 65],
-    "day_total": 242,
-    "night_total": 244,
-    "highest_daily": 69
+    "day": [44, 57, 4, 43],
+    "night": [45, 53, 54, 55],
+    "day_total": 148,
+    "night_total": 207,
+    "highest_daily": 57
   },
   "blocks": [
     {"start": "2026-10-03", "end": "2026-10-06", "day_crew": "D", "night_crew": "B", "pairing": "D/B", "day": [45, 29, 43, 26], "night": [52, 42, 54, 63], "day_total": 143, "night_total": 211},
@@ -49,7 +49,11 @@
     {"start": "2026-10-31", "end": "2026-11-03", "day_crew": "C", "night_crew": "A", "pairing": "C/A", "day": [25, 68, 50, 56], "night": [70, 34, 68, 49], "day_total": 199},
     {"start": "2026-11-04", "end": "2026-11-07", "day_crew": "D", "night_crew": "B", "pairing": "D/B", "day": [57, 49, 57, 74], "night": [72, 47, 73, 56], "day_total": 237, "night_total": 248},
     {"start": "2026-11-08", "end": "2026-11-11", "day_crew": "A", "night_crew": "C", "pairing": "A/C", "day": [47, 60, 55, 63], "night": [56, 49, 65, 44], "day_total": 225, "night_total": 214},
-    {"start": "2026-11-12", "end": "2026-11-15", "day_crew": "B", "night_crew": "D", "pairing": "B/D", "day": [62, 59, 69, 52], "night": [61, 57, 61, 65], "day_total": 242, "night_total": 244}
+    {"start": "2026-11-12", "end": "2026-11-15", "day_crew": "B", "night_crew": "D", "pairing": "B/D", "day": [62, 59, 69, 52], "night": [61, 57, 61, 65], "day_total": 242, "night_total": 244},
+    {"start": "2026-11-16", "end": "2026-11-19", "day_crew": "C", "night_crew": "A", "pairing": "C/A", "day": [69, 42, 44, 76], "night": [50, 41, 61, 69], "day_total": 231, "night_total": 221},
+    {"start": "2026-11-20", "end": "2026-11-23", "day_crew": "D", "night_crew": "B", "pairing": "D/B", "day": [52, 34, 47, null], "night": [77, 51, 49, 72], "night_total": 249},
+    {"start": "2026-11-24", "end": "2026-11-27", "day_crew": "A", "night_crew": "C", "pairing": "A/C", "day": [56, 68, 64, 71], "night": [32, 57, 48, 64], "day_total": 259, "night_total": 201},
+    {"start": "2026-11-28", "end": "2026-12-01", "day_crew": "B", "night_crew": "D", "pairing": "B/D", "day": [44, 57, 4, 43], "night": [45, 53, 54, 55], "day_total": 148, "night_total": 207}
   ],
   "entries": [],
   "notes": {
@@ -57,7 +61,19 @@
     "Oct_28_D_Night": "gap, not zero",
     "Oct_31_Nov_3_A_Night": "daily points only; no forced block total",
     "Nov_18_A_Night": "A-coloured pallets only: 31 (Nov 18 19-24, #58-88) + 30 (Nov 19 00-07, #1-30) = 61; 5 stray yellow cells (2407-2532, different number series) excluded",
-    "Nov_19_C_Day": "final: 72 C-coloured pallets (#31-102) as of the 6:33 PM ET sheet (last modified by Thomas Rabel); unhighlighted #103+ are printed labels not yet produced and were not counted",
-    "Nov_19_A_Night": "not yet run; left blank"
+    "Nov_19_C_Day": "final: 76 C-coloured pallets (#31-106); unhighlighted labels were not counted",
+    "Nov_19_A_Night": "A-coloured pallets only: 28 (Nov 19 19-24, #107-135, #122 not used) + 41 (Nov 20 00-07, #1-41) = 69",
+    "Nov_20_B_Night": "35 (Nov 20 19-24) + 42 (Nov 21 00-07)",
+    "Nov_21_D_Day": "34 = 31 yellow + 3 pallets (#70-72) highlighted orange inside the D run, made from pulled weight; counted as D",
+    "Nov_22_B_Night": "37 (Nov 22 19-24) + 12 (Nov 23 00-07, #1-12; split from the written shift-change note at #13)",
+    "Nov_23_D_Day": "no day-shift pallets recorded; gap, not zero",
+    "Nov_23_B_Night": "30 (Nov 23 19-24, #13-42) + 42 (Nov 24 00-07); shift split from the written note at #13",
+    "Nov_24_C_Night": "32 (Nov 24 19-24); no pallets before the first day pallet on Nov 25",
+    "Nov_25_A_Day": "68 A-coloured; #49 is uncoloured between A pallets and was not counted",
+    "Nov_26_C_Night": "35 (Nov 26 19-24; 20 in light blue, 15 in the usual C blue) + 13 (Nov 27 00-07)",
+    "Nov_27_C_Night": "30 (Nov 27 19-24) + 34 (Nov 28 00-07); C pallets in pale blue-grey",
+    "Nov_30_B_Day": "4 pallets only on the day shift",
+    "Dec_2_C_Day": "56 pallets highlighted green in the C day slot",
+    "Dec_2_A_Night": "39 kept from the app (Dec 2 19-24); 7 more A pallets after midnight on Dec 3 would make 46"
   }
 }
