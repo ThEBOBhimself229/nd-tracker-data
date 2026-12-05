@@ -1,6 +1,6 @@
 {
   "title": "ND Tracker shared figures — 8 Pocket pallets per day",
-  "updated": "2026-12-03 11:35 PM EST",
+  "updated": "2026-12-05 6:13 PM EST",
   "timezone": "America/New_York",
   "machine": "8 Pocket",
   "crew_leaders": {
@@ -23,8 +23,8 @@
     "night_crew": "A",
     "pairing": "C/A",
     "in_progress": true,
-    "day": [56, null, null, null],
-    "night": [39, null, null, null]
+    "day": [56, 61, 43, null],
+    "night": [46, 28, 58, null]
   },
   "last_block": {
     "start": "2026-11-28",
@@ -74,6 +74,12 @@
     "Nov_27_C_Night": "30 (Nov 27 19-24) + 34 (Nov 28 00-07); C pallets in pale blue-grey",
     "Nov_30_B_Day": "4 pallets only on the day shift",
     "Dec_2_C_Day": "56 pallets highlighted green in the C day slot",
-    "Dec_2_A_Night": "39 kept from the app (Dec 2 19-24); 7 more A pallets after midnight on Dec 3 would make 46"
+    "Dec_2_A_Night": "39 (Dec 2 19-24, #94-132, including #107 in official A colour) + 7 (Dec 3 00-07, #1-7) = 46; previous shared file kept 39 from the app (19-24 only)",
+    "Dec_3_C_Day": "61 pallets highlighted green (#8-68)",
+    "Dec_3_A_Night": "28 (Dec 3 19-24, #69-97 orange; #84 uncoloured and not counted, never labeled) + 0 after midnight (Dec 4 #1-18 are C-coloured and counted as C day, not A)",
+    "Dec_4_C_Day": "43 = 18 C pale (#1-18) + 25 C light blue (#19-43)",
+    "Dec_4_A_Night": "30 (Dec 4 19-24, #44-73 orange) + 28 (Dec 5 00-07, #1-28; #15-22 in theme5, rest orange) = 58; Bob counted 59 from labels #71-#29, which would include Dec 5 #29 (first green C pallet)",
+    "Dec_5_C_Day": "in progress at last save (5:58 PM EST): 43 green highlighted (#29-71) plus 15 uncoloured (#72-86); left null until the shift is complete",
+    "Dec_5_A_Night": "not started; left null"
   }
 }
