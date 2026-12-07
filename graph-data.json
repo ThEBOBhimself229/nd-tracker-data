@@ -1,6 +1,6 @@
 {
   "title": "ND Tracker shared figures — 8 Pocket pallets per day",
-  "updated": "2026-12-06 7:04 PM EST",
+  "updated": "2026-12-07 6:58 AM EST",
   "timezone": "America/New_York",
   "machine": "8 Pocket",
   "crew_leaders": {
@@ -24,13 +24,13 @@
     "pairing": "D/B",
     "in_progress": true,
     "day": [
-      57,
+      58,
       null,
       null,
       null
     ],
     "night": [
-      null,
+      54,
       null,
       null,
       null
@@ -50,12 +50,12 @@
     ],
     "night": [
       46,
-      28,
+      29,
       58,
       53
     ],
     "day_total": 208,
-    "night_total": 185,
+    "night_total": 186,
     "highest_daily": 61
   },
   "blocks": [
@@ -385,12 +385,12 @@
       ],
       "night": [
         46,
-        28,
+        29,
         58,
         53
       ],
       "day_total": 208,
-      "night_total": 185
+      "night_total": 186
     }
   ],
   "entries": [],
@@ -414,11 +414,12 @@
     "Dec_2_C_Day": "56 pallets highlighted green in the C day slot",
     "Dec_2_A_Night": "39 (Dec 2 19-24, #94-132, including #107 in official A colour) + 7 (Dec 3 00-07, #1-7) = 46; previous shared file kept 39 from the app (19-24 only)",
     "Dec_3_C_Day": "61 pallets highlighted green (#8-68)",
-    "Dec_3_A_Night": "28 recorded (Dec 3 19-24, #69-97 orange; #84 uncoloured and not counted on the earlier pull, never labeled) + 0 after midnight (Dec 4 #1-18 are C-coloured and counted as C day, not A). The 20261203 sheet now shows 29 contiguous (#69-97); left at 28 pending verify",
+    "Dec_3_A_Night": "29 (Dec 3 19-24, #69-97 contiguous; #84 now highlighted) + 0 after midnight; verified, was pending (previously 28)",
     "Dec_4_C_Day": "43 = 18 C pale (#1-18) + 25 C light blue (#19-43)",
     "Dec_4_A_Night": "30 (Dec 4 19-24, #44-73 orange) + 28 (Dec 5 00-07, #1-28; #15-22 in theme5, rest orange) = 58; Bob counted 59 from labels #71-#29, which would include Dec 5 #29 (first green C pallet)",
     "Dec_5_C_Day": "48 C-coloured pallets (#29-76), all C blue",
     "Dec_5_A_Night": "30 (Dec 5 19-24, #77-106) + 23 (Dec 6 00-07, #1-23, A-coloured orange) = 53",
-    "Dec_6_D_Day": "56 yellow (#24-63, #65-79) plus #64 amber inside the D run = 57, per Nov 21 precedent. #80-92 (13 pallets) were not yet highlighted at last pull; 57 is likely final but not certain"
+    "Dec_6_D_Day": "final 58: yellow D run #24-80 incl. #80 newly yellow; #64 amber inside the D run counted as D per Nov 21 precedent",
+    "Dec_6_B_Night": "provisional, re-pull after 7 AM: 26 (Dec 6 19-24, #81-106) + 28 (Dec 7 00-07, #1-28) = 54; Dec 7 #29-42 (14) not yet highlighted, would make 68 if B"
   }
 }
