@@ -1,6 +1,6 @@
 {
   "title": "ND Tracker shared figures — 8 Pocket pallets per day",
-  "updated": "2026-12-08 6:59 AM EST",
+  "updated": "2026-12-08 6:55 PM EST",
   "timezone": "America/New_York",
   "machine": "8 Pocket",
   "crew_leaders": {
@@ -26,7 +26,7 @@
     "day": [
       58,
       51,
-      null,
+      43,
       null
     ],
     "night": [
@@ -422,7 +422,8 @@
     "Dec_6_D_Day": "final 58: yellow D run #24-80 incl. #80 newly yellow; #64 amber inside the D run counted as D per Nov 21 precedent",
     "Dec_6_B_Night": "final 63: 26 (Dec 6 19-24, #81-106) + 37 (Dec 7 00-07, #1-37 B); #29-37 now B-highlighted, D day starts #38",
     "Dec_7_D_Day": "final 51: D yellow #38-88 incl. amber #44, #45, #60; B night starts right after at #89",
-    "Dec_7_B_Night": "56 so far: 28 (Dec 7 19-24, #89-116 B) + 28 (Dec 8 00-07, #1-28 B); Dec 8 #29-42 (14) unhighlighted, not counted; sheet saved 6:46 AM ET; recheck next pull",
+    "Dec_7_B_Night": "final 56: 28 (Dec 7 19-24, #89-116 B) + 28 (Dec 8 00-07, #1-28 B); Dec 8 #29-42 now D-highlighted, so B night ended at #28",
+    "Dec_8_D_Day": "43 so far: D yellow #29-71 incl. amber #43, #45, #46, #61; #72-76 unhighlighted, not counted; sheet saved 5:35 PM ET; day shift ends 7 PM; recheck next pull",
     "Dec_6_D_Day_check": "#49 is on both tabs with different parent rolls; unique D count #24-80 is 57 vs stored 58; left unchanged"
   }
 }
